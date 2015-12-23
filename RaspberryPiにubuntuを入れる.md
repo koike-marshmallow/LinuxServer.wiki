@@ -39,4 +39,13 @@ $ sudo apt-get install openssh-server
 
 
 ## 日本語化設定
-編集中～
+#### デフォルトロケールの変更
+下記のコマンドを実行する
+```
+$ sudo apt-get install language-pack-ja
+$ sudo update-locale LANG=ja_JP.UTF8
+```
+
+#### キーボードレイアウトの変更
+1. 下記のコマンドを実行する
+`dpkg-reconfigure keyboard-configuration`
