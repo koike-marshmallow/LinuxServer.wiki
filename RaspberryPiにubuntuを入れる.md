@@ -47,9 +47,9 @@ $ sudo update-locale LANG=ja_JP.UTF8
 ```
 
 #### キーボードレイアウトの変更
-1. 下記のコマンドを実行する
+- 下記のコマンドを実行する    
 ```
-dpkg-reconfigure keyboard-configuration
+$ dpkg-reconfigure keyboard-configuration
 ```
-1. 設定画面が表示されれば、下記の順に選択してキーボードレイアウトを設定する。
-
+- 設定画面が表示されれば、下記の順に選択してキーボードレイアウトを設定する。  
+  `Generic 105-key (intl)PC`→`Japanese`→`Japanese`→`The default for the keyboard layout`→`No compose key`
