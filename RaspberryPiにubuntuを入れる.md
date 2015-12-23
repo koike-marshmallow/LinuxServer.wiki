@@ -48,4 +48,8 @@ $ sudo update-locale LANG=ja_JP.UTF8
 
 #### キーボードレイアウトの変更
 1. 下記のコマンドを実行する
-`dpkg-reconfigure keyboard-configuration`
+```
+dpkg-reconfigure keyboard-configuration
+```
+1. 設定画面が表示されれば、下記の順に選択してキーボードレイアウトを設定する。
+
