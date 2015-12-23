@@ -38,5 +38,5 @@ $ sudo apt-get install openssh-server
 
 
 
-
-
+## 日本語化設定
+編集中～
