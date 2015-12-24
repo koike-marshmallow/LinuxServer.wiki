@@ -39,6 +39,8 @@ $ sudo apt-get install openssh-server
 
 
 ## 日本語化設定
+- デフォルトロケールの設定から記述していますが、日本語が文字化けするコンソールを使用する場合、デフォルトロケールの設定の前に、キーボードレイアウトとタイムゾーンを変更することをおすすめします。
+
 #### デフォルトロケールの変更
 下記のコマンドを実行する
 ```
@@ -49,7 +51,15 @@ $ sudo update-locale LANG=ja_JP.UTF8
 #### キーボードレイアウトの変更
 - 下記のコマンドを実行する    
 ```
-$ dpkg-reconfigure keyboard-configuration
+$ sudo dpkg-reconfigure keyboard-configuration
 ```
 - 設定画面が表示されれば、下記の順に選択してキーボードレイアウトを設定する。  
   `Generic 105-key (intl)PC`→`Japanese`→`Japanese`→`The default for the keyboard layout`→`No compose key`
+
+#### タイムゾーンの変更
+- 下記のコマンドを実行する
+```
+$ sudo dpkg-reconfigure tzdata
+```
+- 設定画面が表示されれば、下記の順に選択してタイムゾーンを設定する。
+  `Asia`→`Tokyo`
