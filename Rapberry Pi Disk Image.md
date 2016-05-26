@@ -88,7 +88,13 @@ sambaを導入しファイルサーバーをセットアップします。
 $ sudo apt-get install samba
 ```
 sambaが導入されたら、`/etc/samba/smb.conf`を編集してsambaの初期設定を行います
-sample
+
+また、sambaのユーザーを追加するには下記のコマンドを順に実行します
+```
+$ sudo useradd <ユーザー名>
+$ sudo passwd <ユーザー名>
+$ sudo pdbedit -a -u <ユーザー名>
+```
 
 ### dlnaサーバの設定
 minidlnaを導入しメディアサーバをセットアップします。
